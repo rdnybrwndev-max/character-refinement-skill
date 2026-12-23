@@ -15,7 +15,7 @@ Design and refine visuals with Open Design on the Mac Studio; maintain the desig
 
 ## How a thread works
 1. Read CLAUDE.md and HANDOFF.md in every repo you touch before changing anything.
-2. Run the repo's test or build command before opening a PR. Say in the PR body what you ran.
+2. Before opening a PR, run the build and the tests for the changed part, as agent-hub GITHUB-RULES.md section 5 says. Say in the PR body what you ran.
 3. If you can't reach something you need (a repo, secret, API, connector), say exactly what's missing in your first message and stop. Don't mock or guess.
 4. Ask before: deleting data, changing deploy config or production servers, sending anything to clients.
 5. Before finishing, update HANDOFF.md (rewrite Current state, append to Session log), commit, and push.
